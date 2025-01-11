@@ -495,3 +495,4 @@
 2025-11-23 04:17:03 update API docs
 2025-01-30 23:50:41 better error handling
 2025-02-08 21:09:06 fix timezone issue
+2025-01-11 07:22:55 fix config bug
