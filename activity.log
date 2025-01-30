@@ -493,3 +493,4 @@
 2025-06-20 01:50:39 reduce complexity
 2025-08-02 10:35:10 fix typo in code
 2025-11-23 04:17:03 update API docs
+2025-01-30 23:50:41 better error handling
