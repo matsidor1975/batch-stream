@@ -829,3 +829,4 @@
 2025-10-04 14:02:37 add helper function
 2025-10-13 19:17:09 add tests
 2025-10-16 02:31:08 improve security
+2025-05-03 11:32:24 reduce complexity
