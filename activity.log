@@ -579,3 +579,4 @@
 2025-02-07 04:18:18 update configs
 2025-03-05 03:11:31 restructure modules
 2025-05-30 04:05:34 minor refactor
+2025-05-26 10:33:08 better error handling
