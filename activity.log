@@ -912,3 +912,4 @@
 2025-07-21 10:50:17 update docs with examples
 2025-04-17 01:12:06 minor refactor
 2025-06-18 09:06:29 better error handling
+2025-09-06 18:34:11 add integration tests
