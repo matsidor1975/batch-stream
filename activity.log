@@ -690,3 +690,4 @@
 2025-09-08 15:31:19 update schema migration
 2025-04-21 01:53:55 better error handling
 2025-05-04 22:23:39 fix build error
+2025-10-04 22:08:28 fix docker build
