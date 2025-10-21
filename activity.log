@@ -560,3 +560,4 @@
 2025-11-11 11:52:11 update logging
 2025-06-10 01:42:15 add integration tests
 2025-08-15 03:31:26 add sample data
+2025-10-21 08:57:58 better error handling
